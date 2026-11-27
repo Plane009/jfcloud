@@ -1,6 +1,6 @@
 # 疾风云官网（JFCLOUD）
 
-疾风云官网入口：[点击进入疾风云 JFCLOUD 官网](https://aff.kitdude.com/jifeng)
+疾风云官网入口：[点击进入疾风云 JFCLOUD 官网](https://aff.kitdude.com/jifeng?utm_source=github.com%2FPlane009%2Fjfcloud&utm_content=article_inline)
 
 疾风云的页面品牌为 JFCLOUD，提供 100 GB 到 1,200 GB 月流量套餐，月付 ¥24.99 起。套餐按流量、在线客户端数量和最高速率分级，并提供国内中转、IPLC 专线、流媒体解锁及多种客户端订阅支持。
 
@@ -49,7 +49,7 @@
 
 ### 疾风云官网地址是什么？
 
-疾风云官网入口为：[https://aff.kitdude.com/jifeng](https://aff.kitdude.com/jifeng)。
+疾风云官网入口为：[https://aff.kitdude.com/jifeng](https://aff.kitdude.com/jifeng?utm_source=github.com%2FPlane009%2Fjfcloud&utm_content=article_inline)。
 
 ### 疾风云和 JFCLOUD 是同一个吗？
 
@@ -65,4 +65,4 @@
 
 ## 进入疾风云官网
 
-[点击进入疾风云 JFCLOUD 官网，查看套餐和优惠](https://aff.kitdude.com/jifeng)
+[点击进入疾风云 JFCLOUD 官网，查看套餐和优惠](https://aff.kitdude.com/jifeng?utm_source=github.com%2FPlane009%2Fjfcloud&utm_content=article_inline)
